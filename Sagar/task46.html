@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <h1 align="center">Google Company</h1>
+    <h2 align="center">Job Application Form</h2>
+    <hr>
+
+    <form>
+
+        <fieldset>
+            <legend><b>Personal Details</b></legend>
+
+            <label>Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <br>
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter email" required>
+            <br>
+
+            <label>Mobile Number:</label>
+            <input type="tel" name="mobile" maxlength="10" placeholder="Enter mobile number">
+            <br>
+
+            <label>Address:</label>
+            <textarea name="address" rows="4" cols="30" placeholder="Enter your address"></textarea>
+            <br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Education Details</b></legend>
+
+            <label>Qualification:</label>
+        <select name="Qualification" >
+                <option>Select Qualification</option>
+                <option>10th</option>
+                <option>Intermediate</option>
+                <option>Diploma</option>
+                <option>B.Tech</option>
+                <option>Degree</option>
+                <option>M.Tech</option>
+            </select>
+            <br>
+
+            <label>College Name:</label>
+            <input type="text" name="college">
+            <br>
+
+            <label>Passing Year:</label>
+            <input type="number" name="year">
+            
+
+            <label>Percentage:</label>
+            <input type="number" name="percentage">
+            <br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Skills</b></legend>
+
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <br>
+
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <br>
+
+            <input type="checkbox" name="skills" value="Java"> Java
+            <br>
+            <input type="checkbox" name="skills" value="Python"> Python
+            <br>
+
+            <input type="checkbox" name="skills" value="SQL"> SQL
+            <br>
+        </fieldset>
+
+        <br>
+
+
+        <fieldset>
+            <legend><b>Declaration</b></legend>
+
+            <input type="checkbox" name="declaration" required>
+            I hereby declare that all the information provided above is true and correct.
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Reset">
+        </center>
+
+    </form>
+
+    <br>
+
+
+</body>
+</html>

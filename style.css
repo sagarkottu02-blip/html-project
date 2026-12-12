@@ -1,0 +1,39 @@
+input{
+    color:black;
+    border: none;
+border-bottom: 1px solid black;
+margin: 20px;
+padding:none;
+
+}
+label{
+    color:black;
+}
+#Application{
+    text-align: center;
+}
+*{
+    background-color: rgb(244, 240, 255);
+}
+#Note
+{
+    color: red;
+}
+nav{
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+}
+img{
+    border: 2px solid black;
+    width: 40%;
+    height: 30%;
+}
+*{
+    background-color: cyan;
+    
+}
+th{
+    color: black;
+}
+
